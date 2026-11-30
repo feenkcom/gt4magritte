@@ -334,8 +334,8 @@ GtMagritteModelExamples >> simplePasswordObject [
 	<gtExample>
 	<return: #Dictionary>
 	^ Dictionary new
-		at: 'id' put: '1233232';
-		at: 'login' put: 'joe';
-		at: 'password' put: 'secret password';
+		at: #id put: '1233232';
+		at: #login put: 'joe';
+		at: #password put: 'secret password';
 		yourself
 ]
