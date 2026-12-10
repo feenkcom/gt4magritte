@@ -13,13 +13,13 @@ BaselineOfGToolkit4Magritte >> baseline: spec [
 				spec repository: 'github://feenkcom/magritte:v4.0.24/source' ].
 		spec
 			baseline: 'Brick' with: [
-				spec repository: 'github://feenkcom/Brick:v0.9.212/src' ].
+				spec repository: 'github://feenkcom/Brick:v0.9.213/src' ].
 		spec
 			baseline: 'GToolkitCompleter' with: [
-				spec repository: 'github://feenkcom/gtoolkit-completer:v0.9.215/src' ].
+				spec repository: 'github://feenkcom/gtoolkit-completer:v0.9.216/src' ].
 		spec
 			baseline: 'GToolkitBasicUtility' with: [
-				spec repository: 'github://feenkcom/gtoolkit-utility:v0.9.82/src' ].
+				spec repository: 'github://feenkcom/gtoolkit-utility:v0.9.83/src' ].
 
 		spec package: 'GToolkit4Magritte-Core' with: [
 			spec requires: #(#MagritteForGToolkit #Brick #GToolkitCompleter #GToolkitBasicUtility) ].
